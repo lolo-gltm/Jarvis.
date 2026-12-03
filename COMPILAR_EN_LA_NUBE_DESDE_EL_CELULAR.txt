@@ -1,0 +1,47 @@
+LOLO JARVIS GEMINI — COMPILACIÓN EN LA NUBE DESDE EL CELULAR
+==============================================================
+
+IMPORTANTE
+----------
+Este paquete NO contiene un APK. Contiene el proyecto Android y un flujo
+de GitHub Actions que compila el APK automáticamente en servidores de GitHub.
+Floot no compila directamente este proyecto Kotlin: Floot empaqueta apps web
+con Capacitor y eso implicaría reconstruir partes nativas como el servicio
+de voz en segundo plano. Por eso se conserva el proyecto Android actual.
+
+PASOS DESDE EL MOTOROLA
+-----------------------
+1. Descomprimí este ZIP con la app Archivos del teléfono.
+2. Entrá a https://github.com y creá una cuenta o iniciá sesión.
+3. Creá un repositorio nuevo. Puede ser privado. Nombre sugerido:
+   lolo-jarvis-gemini
+4. Dentro del repositorio, elegí Add file > Upload files.
+5. Subí TODO el contenido de la carpeta LOLO_JARVIS_GEMINI_ANDROID,
+   incluyendo la carpeta oculta .github.
+   Si no ves .github, activá "Mostrar archivos ocultos" en la app Archivos.
+   La carpeta .github debe quedar en la raíz del repositorio, al mismo nivel
+   que app/, build.gradle.kts y settings.gradle.kts.
+6. Confirmá con Commit changes.
+7. Abrí la pestaña Actions del repositorio.
+8. Esperá que termine "Build LOLO JARVIS Android APK".
+9. Abrí la ejecución terminada y descargá el artefacto
+   LOLO-JARVIS-GEMINI-APK.
+10. Descomprimí el artefacto ZIP y abrí app-debug.apk para instalarlo.
+    Android puede pedir permiso para instalar apps desde Chrome/Archivos.
+
+SI FALLA
+--------
+Abrí Actions, tocá la ejecución roja y compartí el texto del error.
+No compartas tu clave Gemini ni capturas donde aparezca.
+
+MODELO
+------
+El proyecto está configurado con gemini-3.8-flash, modelo que aparece
+en la lista oficial de modelos de Gemini API.
+
+ESTADO
+------
+- Proyecto Android Kotlin preservado.
+- Flujo automático de compilación añadido.
+- No se ha ejecutado aún una compilación remota.
+- El APK solo existirá después de que GitHub Actions complete la compilación.

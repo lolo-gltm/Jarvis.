@@ -1,0 +1,22 @@
+INFORME TÉCNICO — LOLO JARVIS GEMINI
+Fecha: 3 de diciembre de 2026
+
+CAMBIO PRINCIPAL
+La variante Android deja el modelo local Qwen/llama.cpp y usa Gemini 3.8 Flash por la API oficial. La clave se introduce a mano en Ajustes, se cifra con AES-GCM y se protege con Android Keystore. Kotlin realiza la llamada HTTPS para que el JavaScript no reciba la clave.
+
+SEGURIDAD
+- Clave nunca hardcodeada ni incluida en archivos de configuración del proyecto.
+- La bóveda cifra con AES-256-GCM y genera una clave no exportable en Android Keystore.
+- El endpoint utiliza TLS y la clave viaja en el encabezado x-goog-api-key, no en la URL.
+- La app no registra la clave.
+- La protección de almacenamiento no elimina el riesgo de extracción/intercepción en dispositivos comprometidos. La recomendación para distribución pública es un backend.
+- La aplicación desactiva Android Auto Backup, evitando respaldar los datos privados de app.
+
+LIMITACIONES
+- Gemini necesita Internet.
+- El nivel gratis tiene límites variables; HTTP 429 comunica que la cuota o rate limit fue alcanzado.
+- Google indica que contenido del nivel gratuito puede usarse para mejorar productos.
+- Se utiliza REST generateContent; se procesa una respuesta de texto de la primera candidate.
+- No se añadió streaming; la respuesta llega completa.
+- No se probó una API key real.
+- No se compiló el APK por falta de Android SDK/Gradle instalados en este entorno.

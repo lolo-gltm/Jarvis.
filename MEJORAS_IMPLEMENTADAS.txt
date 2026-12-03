@@ -1,0 +1,23 @@
+LOLO JARVIS — ADAPTACIÓN A GEMINI
+=================================
+
+[x] Se eliminó la dependencia llama.cpp del módulo Android.
+[x] Se retiró la descarga de Qwen GGUF y su verificación SHA-256.
+[x] Se integró el endpoint Gemini 3.8 Flash generateContent.
+[x] Se añadió una bóveda Android Keystore AES-GCM para la clave API.
+[x] Se añadió guardar, consultar estado y eliminar la clave desde la interfaz.
+[x] Se conectó el chat Android a Gemini por HTTPS desde Kotlin.
+[x] Se convirtió el historial de roles assistant/user a model/user para Gemini.
+[x] Se añadieron instrucciones de sistema en español argentino y contexto opcional de memoria.
+[x] Se añadieron mensajes comprensibles para errores 400, 403, 429, 503, timeout y falta de Internet.
+[x] Se retiraron del panel Android los controles de descarga del modelo local.
+[x] Se mantiene la versión web separada: su chat utiliza el backend /api/chat y no expone claves en JavaScript.
+[ ] Sincronizar Gradle en un entorno Android.
+[ ] Compilar APK debug/release.
+[ ] Instalar en Motorola y probar clave, chat, voz, memoria y manejo de cuota.
+
+VALIDACIÓN REALIZADA EN ESTE ENTORNO
+- Comprobaciones de sintaxis estática Kotlin/JS/XML/Gradle en la medida de las herramientas disponibles.
+- Búsqueda de referencias huérfanas a llama/Qwen/Anthropic en el camino Android.
+- Revisión del armado de JSON y lectura de respuestas Gemini.
+- La compilación Android y la llamada real con una clave personal NO se realizaron.

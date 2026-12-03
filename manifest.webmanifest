@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "LOLO JARVIS - Asistente Personal",
+  "short_name": "LOLO JARVIS",
+  "description": "Asistente personal con voz, memoria local y acciones seguras.",
+  "lang": "es-AR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#050b14",
+  "theme_color": "#06111f",
+  "icons": [
+    {"src": "/icons/jarvis-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icons/jarvis-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

@@ -1,0 +1,16 @@
+QA ESTÁTICO — LOLO JARVIS GEMINI
+================================
+
+Comprobaciones previstas para esta entrega:
+[x] Sin dependencias llama.cpp/Qwen.
+[x] Clave no incluida como literal en el proyecto.
+[x] Clave guardada cifrada en Android Keystore (AES/GCM).
+[x] Llamada Gemini nativa en Kotlin; el API key no se pasa desde el JS a cada request.
+[x] HTTPS y x-goog-api-key header.
+[x] Manejo de errores HTTP más comunes.
+[x] Manejo de falta de clave y falta de conexión.
+[x] UI Gemini visible solo dentro de Android nativo.
+[x] PWA no realiza llamadas directas a Gemini con clave expuesta.
+[ ] Gradle Sync en Android SDK.
+[ ] APK compilado.
+[ ] Test en teléfono físico.
